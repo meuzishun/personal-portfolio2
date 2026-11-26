@@ -98,20 +98,6 @@ const projectsData = [
     link: 'https://meuzishun.github.io/cv-project/',
     repository: 'https://github.com/meuzishun/cv-project',
   },
-  // {
-  //   title: '',
-  //   imageFile: null,
-  //   description: '',
-  //   link: '',
-  //   repository: '',
-  // },
-  // {
-  //   title: '',
-  //   imageFile: null,
-  //   description: '',
-  //   link: '',
-  //   repository: '',
-  // },
 ];
 
 export { projectsData };
