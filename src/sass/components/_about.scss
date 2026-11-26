@@ -56,3 +56,14 @@
 .hidden {
   transform: translateY(-100%);
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .about .icons-container .tech-icons {
+    animation: none;
+  }
+
+  .showing,
+  .hiding {
+    animation-duration: 1ms;
+  }
+}
