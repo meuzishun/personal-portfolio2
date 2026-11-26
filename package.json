@@ -5,8 +5,8 @@
   "homepage": "https://meuzishun.github.io/personal-portfolio2",
   "main": "index.js",
   "scripts": {
-    "build": "webpack",
-    "dev": "webpack serve",
+    "build": "webpack --mode production",
+    "dev": "webpack serve --mode development",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
   },
