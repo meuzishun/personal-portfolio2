@@ -15,10 +15,10 @@ contactLinks.forEach(({ label, href, iconFile }) => {
   const link = document.createElement('a');
   link.href = href;
 
-  const icon = document.createElement('object');
+  const icon = document.createElement('img');
   icon.classList.add('icon');
-  icon.type = 'image/svg+xml';
-  icon.data = iconFile;
+  icon.src = iconFile;
+  icon.alt = label;
 
   link.appendChild(icon);
   linksContainer.appendChild(link);
