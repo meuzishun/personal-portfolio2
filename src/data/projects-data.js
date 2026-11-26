@@ -17,7 +17,7 @@ const projectsData = [
     description:
       'A music training application that plays musical gestures of various lengths for the user to play back. Helpful with music theory and aural skills.',
     link: 'https://dev.meuzishun.com/',
-    repository: 'https://github.com/meuzishun',
+    repository: 'https://github.com/meuzishun/player-piano',
   },
   {
     title: "You're Gonna Make Me Blog",
