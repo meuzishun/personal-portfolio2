@@ -33,6 +33,7 @@ function createProjectCard({
   projectLiveLink.classList.add('project-live-link');
   projectLiveLink.href = link;
   projectLiveLink.target = '_blank';
+  projectLiveLink.rel = 'noopener noreferrer';
   projectLiveLink.textContent = 'Live Site';
   projectLinks.appendChild(projectLiveLink);
 
@@ -41,6 +42,7 @@ function createProjectCard({
   projectRepoLink.href = repository;
   projectRepoLink.textContent = 'Repo';
   projectRepoLink.target = '_blank';
+  projectRepoLink.rel = 'noopener noreferrer';
   projectLinks.appendChild(projectRepoLink);
 
   return projectCard;
