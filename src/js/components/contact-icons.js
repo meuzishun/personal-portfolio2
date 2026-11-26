@@ -1,32 +1,27 @@
 import githubIconFile from '../../assets/icons/contact/github-original.svg';
-import linkedinIconFile from '../../assets/icons/contact/linkedin-original.svg';
-import twitterIconFile from '../../assets/icons/contact/twitter-original.svg';
 
-const contactIconFiles = [githubIconFile, linkedinIconFile, twitterIconFile];
-const hyperlinks = [
-  'https://github.com/meuzishun',
-  'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
-  'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
+const contactLinks = [
+  {
+    label: 'GitHub',
+    href: 'https://github.com/meuzishun',
+    iconFile: githubIconFile,
+  },
 ];
 
 const linksContainer = document.createElement('div');
 linksContainer.classList.add('links');
 
-const contactIcons = contactIconFiles.map((file, index) => {
+contactLinks.forEach(({ label, href, iconFile }) => {
   const link = document.createElement('a');
-  link.href = hyperlinks[index];
+  link.href = href;
 
   const icon = document.createElement('object');
   icon.classList.add('icon');
   icon.type = 'image/svg+xml';
-  icon.data = file;
+  icon.data = iconFile;
 
   link.appendChild(icon);
-  return link;
-});
-
-contactIcons.forEach((icon) => {
-  linksContainer.appendChild(icon);
+  linksContainer.appendChild(link);
 });
 
 export { linksContainer };
