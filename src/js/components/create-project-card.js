@@ -17,6 +17,7 @@ function createProjectCard({
   projectImage.classList.add('project-image');
   projectImage.src = imageFile;
   projectImage.loading = 'lazy';
+  projectImage.alt = `Screenshot of ${title}`;
   projectCard.appendChild(projectImage);
 
   const projectDescription = document.createElement('p');
