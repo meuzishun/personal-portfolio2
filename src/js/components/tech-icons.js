@@ -10,18 +10,18 @@ import jestIconFile from '../../assets/icons/tech/jest-plain.svg';
 import webpackIconFile from '../../assets/icons/tech/webpack.svg';
 import firebaseIconFile from '../../assets/icons/tech/firebase.svg';
 
-const techIconsFile = [
-  htmlIconFile,
-  cssIconFile,
-  jsIconFile,
-  gitIconFile,
-  npmIconFile,
-  sassIconFile,
-  reactIconFile,
-  nodejsIconFile,
-  jestIconFile,
-  webpackIconFile,
-  firebaseIconFile,
+const techIcons = [
+  { name: 'HTML5', file: htmlIconFile },
+  { name: 'CSS3', file: cssIconFile },
+  { name: 'JavaScript', file: jsIconFile },
+  { name: 'Git', file: gitIconFile },
+  { name: 'npm', file: npmIconFile },
+  { name: 'Sass', file: sassIconFile },
+  { name: 'React', file: reactIconFile },
+  { name: 'Node.js', file: nodejsIconFile },
+  { name: 'Jest', file: jestIconFile },
+  { name: 'Webpack', file: webpackIconFile },
+  { name: 'Firebase', file: firebaseIconFile },
 ];
 
 const iconsContainer = document.createElement('div');
@@ -31,11 +31,16 @@ const icons = document.createElement('div');
 icons.classList.add('tech-icons');
 iconsContainer.appendChild(icons);
 
-for (let i = 0, l = techIconsFile.length * 2; i < l; i++) {
-  const icon = document.createElement('object');
+// The list is rendered twice so the carousel can loop seamlessly.
+// The second copy is hidden from assistive technology.
+for (let i = 0, l = techIcons.length * 2; i < l; i++) {
+  const { name, file } = techIcons[i % techIcons.length];
+  const isDuplicate = i >= techIcons.length;
+  const icon = document.createElement('img');
   icon.classList.add('icon');
-  icon.type = 'image/svg+xml';
-  icon.data = techIconsFile[i % techIconsFile.length];
+  icon.src = file;
+  icon.alt = isDuplicate ? '' : name;
+  if (isDuplicate) icon.setAttribute('aria-hidden', 'true');
   icons.appendChild(icon);
 }
 
