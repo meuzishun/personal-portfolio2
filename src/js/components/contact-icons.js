@@ -1,6 +1,12 @@
 import githubIconFile from '../../assets/icons/contact/github-original.svg';
+import linkedInIconFile from '../../assets/icons/contact/linkedin-original.svg';
 
 const contactLinks = [
+  {
+    label: 'LinkedIn',
+    href: 'https://www.linkedin.com/in/andrew-sm1th/',
+    iconFile: linkedInIconFile
+  },
   {
     label: 'GitHub',
     href: 'https://github.com/meuzishun',
