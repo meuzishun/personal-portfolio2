@@ -1,7 +1,7 @@
 {
-  "name": "webpack-starter",
+  "name": "personal-portfolio",
   "version": "1.0.0",
-  "description": "",
+  "description": "Personal portfolio site for Andrew Smith, web developer",
   "homepage": "https://meuzishun.github.io/personal-portfolio2",
   "main": "index.js",
   "scripts": {
@@ -11,7 +11,7 @@
     "deploy": "gh-pages -d dist"
   },
   "keywords": [],
-  "author": "",
+  "author": "Andrew Smith",
   "license": "ISC",
   "devDependencies": {
     "@babel/core": "^7.17.8",
