@@ -35,12 +35,20 @@ function createProjectCard({
   projectLiveLink.target = '_blank';
   projectLiveLink.rel = 'noopener noreferrer';
   projectLiveLink.textContent = 'Live Site';
+  projectLiveLink.setAttribute(
+    'aria-label',
+    `${title} live site (opens in new tab)`
+  );
   projectLinks.appendChild(projectLiveLink);
 
   const projectRepoLink = document.createElement('a');
   projectRepoLink.classList.add('project-repo-link');
   projectRepoLink.href = repository;
   projectRepoLink.textContent = 'Repo';
+  projectRepoLink.setAttribute(
+    'aria-label',
+    `${title} repository (opens in new tab)`
+  );
   projectRepoLink.target = '_blank';
   projectRepoLink.rel = 'noopener noreferrer';
   projectLinks.appendChild(projectRepoLink);
