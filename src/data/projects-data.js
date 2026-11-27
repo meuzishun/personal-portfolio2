@@ -1,6 +1,6 @@
 function importAll(r) {
-  let images = {};
-  r.keys().map((item, index) => {
+  const images = {};
+  r.keys().forEach((item) => {
     images[item.replace('./', '')] = r(item);
   });
   return images;
@@ -98,20 +98,6 @@ const projectsData = [
     link: 'https://meuzishun.github.io/cv-project/',
     repository: 'https://github.com/meuzishun/cv-project',
   },
-  // {
-  //   title: '',
-  //   imageFile: null,
-  //   description: '',
-  //   link: '',
-  //   repository: '',
-  // },
-  // {
-  //   title: '',
-  //   imageFile: null,
-  //   description: '',
-  //   link: '',
-  //   repository: '',
-  // },
 ];
 
 export { projectsData };
