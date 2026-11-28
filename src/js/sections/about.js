@@ -8,17 +8,42 @@ const heading2 = document.createElement('h2');
 heading2.textContent = 'About';
 about.appendChild(heading2);
 
+// Each paragraph is a list of parts: plain text, or { text, href } for a
+// link that opens in a new tab.
 const paragraphs = [
-  "I'm a full-stack software engineer, a published composer, and an educator at several higher education institutions in the New England area. I started programming to build tools that helped my students practice core skills, and it quickly grew into a second career.",
-  "Since then I've helped integrate AI into Aurora, Wise Systems' last-mile delivery coordination product. At Team Forward, I was one of the top contributors to Spark, an app for organizing small local meetups, shipping several end-to-end features on the way to its MVP.",
-  "I like building systems that are easy to change and ready to grow, and I bring the habits teaching gave me: get the fundamentals right, explain things plainly, and treat mistakes as part of the process.",
+  [
+    "I'm a full-stack software engineer, a published composer, and an educator at several higher education institutions in the New England area. I started programming to build tools that helped my students practice core skills, and it quickly grew into a second career.",
+  ],
+  [
+    "Since then I've helped integrate AI into Aurora, ",
+    { text: 'Wise Systems', href: 'https://www.wisesystems.com/' },
+    "' last-mile delivery coordination product. At Team Forward, I was one of the top contributors to ",
+    { text: 'Spark', href: 'https://www.startspark.io/' },
+    ', an app for organizing small local meetups, shipping several end-to-end features on the way to its MVP.',
+  ],
+  [
+    'I like building systems that are easy to change and ready to grow, and I bring the habits teaching gave me: get the fundamentals right, explain things plainly, and treat mistakes as part of the process.',
+  ],
 ];
 
-paragraphs.forEach((paragraph) => {
+paragraphs.forEach((parts) => {
   const blurb = document.createElement('p');
-  blurb.textContent = paragraph;
+  parts.forEach((part) => {
+    if (typeof part === 'string') {
+      blurb.append(part);
+      return;
+    }
+    const link = document.createElement('a');
+    link.href = part.href;
+    link.textContent = part.text;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.setAttribute('aria-label', `${part.text} (opens in new tab)`);
+    blurb.appendChild(link);
+  });
   about.appendChild(blurb);
 });
+
 about.appendChild(iconsContainer);
 
 export { about };
