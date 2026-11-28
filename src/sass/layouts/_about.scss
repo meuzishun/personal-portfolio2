@@ -9,6 +9,10 @@
 
   p {
     max-width: 70ch;
+
+    & + p {
+      margin-top: 1rem;
+    }
   }
 
   .icons-container {
