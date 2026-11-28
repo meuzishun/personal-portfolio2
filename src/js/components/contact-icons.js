@@ -1,11 +1,13 @@
 import githubIconFile from '../../assets/icons/contact/github-original.svg';
 import linkedInIconFile from '../../assets/icons/contact/linkedin-original.svg';
+import emailIconFile from '../../assets/icons/contact/email-outline.svg';
+import { emailAddress } from './email.js';
 
 const contactLinks = [
   {
     label: 'LinkedIn',
     href: 'https://www.linkedin.com/in/andrew-sm1th/',
-    iconFile: linkedInIconFile
+    iconFile: linkedInIconFile,
   },
   {
     label: 'GitHub',
@@ -13,6 +15,14 @@ const contactLinks = [
     iconFile: githubIconFile,
     // The GitHub logo is single-color white, so it is darkened in the
     // light theme.
+    mono: true,
+  },
+  {
+    label: 'Email',
+    href: `mailto:${emailAddress}`,
+    iconFile: emailIconFile,
+    // Opens the visitor's mail app rather than a new tab.
+    external: false,
     mono: true,
   },
 ];
@@ -23,17 +33,19 @@ function createContactLinks() {
   const linksContainer = document.createElement('div');
   linksContainer.classList.add('links');
 
-  contactLinks.forEach(({ label, href, iconFile, mono }) => {
+  contactLinks.forEach(({ label, href, iconFile, mono, external = true }) => {
     const link = document.createElement('a');
     link.href = href;
-    link.target = '_blank';
-    link.rel = 'noopener noreferrer';
+    if (external) {
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+    }
 
     const icon = document.createElement('img');
     icon.classList.add('icon');
     if (mono) icon.classList.add('icon-mono');
     icon.src = iconFile;
-    icon.alt = `${label} (opens in new tab)`;
+    icon.alt = external ? `${label} (opens in new tab)` : label;
 
     link.appendChild(icon);
     linksContainer.appendChild(link);
