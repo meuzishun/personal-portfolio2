@@ -33,7 +33,6 @@ const projectsData = [
     repository: 'https://github.com/meuzishun/single-chord-identification',
   },
   {
-    featured: true,
     title: "You're Gonna Make Me Blog",
     imageFile: images['blog-image.jpg'],
     description:
@@ -43,7 +42,6 @@ const projectsData = [
     repository: 'https://github.com/meuzishun/blog-client',
   },
   {
-    featured: true,
     title: "Where's Waldo",
     imageFile: images['waldo.jpg'],
     description:
@@ -53,7 +51,6 @@ const projectsData = [
     repository: 'https://github.com/meuzishun/wheres-waldo',
   },
   {
-    featured: true,
     title: 'Battleship',
     imageFile: images['battleship.jpg'],
     description:
