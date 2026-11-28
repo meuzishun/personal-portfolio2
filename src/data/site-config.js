@@ -1,8 +1,7 @@
-// Site-wide content that still needs real values.
+// Site-wide content.
 
-// TODO: Replace with your own one- or two-sentence pitch.
 const pitch =
-  'Placeholder pitch: one or two sentences about what you build and what you are looking for.';
+  "Software engineer, composer, professor. I build systems that scale, explain things without the jargon, and make my mistakes early so they're cheap.";
 
 // TODO: Set to your résumé before deploying. Either a link (e.g. a Google
 // Drive PDF) or a file in src/assets imported like the images.
