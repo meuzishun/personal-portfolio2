@@ -50,16 +50,17 @@ projectsButton.href = '#portfolio';
 projectsButton.textContent = 'View projects';
 actions.appendChild(projectsButton);
 
-const resumeButton = document.createElement('a');
-resumeButton.classList.add('button-secondary');
-resumeButton.href = resumeUrl || '#';
-resumeButton.textContent = 'Résumé';
+// Only shown once a résumé link is set in site-config.js.
 if (resumeUrl) {
+  const resumeButton = document.createElement('a');
+  resumeButton.classList.add('button-secondary');
+  resumeButton.href = resumeUrl;
+  resumeButton.textContent = 'Résumé';
   resumeButton.target = '_blank';
   resumeButton.rel = 'noopener noreferrer';
   resumeButton.setAttribute('aria-label', 'Résumé (opens in new tab)');
+  actions.appendChild(resumeButton);
 }
-actions.appendChild(resumeButton);
 
 text.appendChild(createContactLinks());
 
