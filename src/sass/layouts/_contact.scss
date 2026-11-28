@@ -3,7 +3,7 @@
 @use '../components/' as *;
 
 .contact {
-  grid-area: contact;
+  padding: 2rem 0;
   background-color: var(--color-surface);
   border-top: 1px solid var(--color-border);
   display: flex;

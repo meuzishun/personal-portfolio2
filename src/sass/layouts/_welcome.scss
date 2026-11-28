@@ -3,8 +3,7 @@
 @use '../components/' as *;
 
 .welcome {
-  max-width: 100vw;
-  grid-area: welcome;
+  min-height: 70vh;
   // Text sits on a dark photo, so it stays light in both themes.
   color: #e6e9ee;
   background-image: radial-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 1)),
