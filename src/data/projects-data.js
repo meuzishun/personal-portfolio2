@@ -11,6 +11,8 @@ const images = importAll(
 );
 
 // Only projects marked `featured: true` are shown on the site.
+// `link` (live site) and `repository` are optional; leave either out
+// and its button is not shown.
 const projectsData = [
   {
     featured: true,
@@ -24,6 +26,15 @@ const projectsData = [
   },
   {
     featured: true,
+    title: 'Single Chord Identification',
+    imageFile: images['single-chord-id.jpg'],
+    description:
+      'An ear-training app for music theory students. It plays a progression to set the key, then a random chord from the categories the student picks, from diatonic triads and inversions to secondary dominants, borrowed chords, and augmented sixths. The student names it by Roman numeral. Sampled piano audio is loaded and scheduled with the Web Audio API.',
+    tech: ['JavaScript', 'Web Audio API', 'HTML', 'Sass'],
+    link: 'https://meuzishun.github.io/single-chord-identification/',
+    repository: 'https://github.com/meuzishun/single-chord-identification',
+  },
+  {
     title: "You're Gonna Make Me Blog",
     imageFile: images['blog-image.jpg'],
     description:
@@ -33,7 +44,6 @@ const projectsData = [
     repository: 'https://github.com/meuzishun/blog-client',
   },
   {
-    featured: true,
     title: "Where's Waldo",
     imageFile: images['waldo.jpg'],
     description:
@@ -43,7 +53,6 @@ const projectsData = [
     repository: 'https://github.com/meuzishun/wheres-waldo',
   },
   {
-    featured: true,
     title: 'Battleship',
     imageFile: images['battleship.jpg'],
     description:
