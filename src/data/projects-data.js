@@ -18,6 +18,7 @@ const projectsData = [
     imageFile: images['playerPiano.jpg'],
     description:
       'An ear-training app for music students. It plays short melodic patterns, the student plays them back on the on-screen piano or their computer keyboard, and each note is checked as they go. All sound is synthesized in the browser with the Web Audio API.',
+    tech: ['JavaScript', 'Web Audio API', 'HTML', 'CSS'],
     link: 'https://dev.meuzishun.com/',
     repository: 'https://github.com/meuzishun/player-piano',
   },
@@ -27,6 +28,7 @@ const projectsData = [
     imageFile: images['blog-image.jpg'],
     description:
       'A full-stack blogging platform: an Express and MongoDB REST API with JWT authentication, plus a React front end for readers. Login state is shared through React context, and API request state is managed with useReducer.',
+    tech: ['React', 'React Router', 'Node.js', 'Express', 'MongoDB', 'JWT'],
     link: 'https://meuzishun.github.io/blog-client/',
     repository: 'https://github.com/meuzishun/blog-client',
   },
@@ -36,6 +38,7 @@ const projectsData = [
     imageFile: images['waldo.jpg'],
     description:
       "A photo-tagging game based on the children's books. Players race to find the hidden characters, and the fastest times are saved to a Firebase leaderboard.",
+    tech: ['React', 'Firebase', 'Firestore'],
     link: 'https://whereswaldo-ea81f.web.app/',
     repository: 'https://github.com/meuzishun/wheres-waldo',
   },
@@ -45,6 +48,7 @@ const projectsData = [
     imageFile: images['battleship.jpg'],
     description:
       'The classic board game against a computer opponent. After a hit, the AI stops firing at random and targets the surrounding cells until the ship is sunk. Ship, board, and player logic is unit-tested with Jest.',
+    tech: ['JavaScript', 'Jest'],
     link: 'https://meuzishun.github.io/battleship/',
     repository: 'https://github.com/meuzishun/battleship',
   },
