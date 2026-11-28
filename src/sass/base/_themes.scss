@@ -15,6 +15,7 @@
   --color-on-accent: #ffffff;
   --color-link: #1a66c9;
   --shadow-color: rgba(16, 24, 40, 0.12);
+  --mono-icon-filter: invert(1);
 }
 
 @mixin dark-tokens {
@@ -29,6 +30,7 @@
   --color-on-accent: #ffffff;
   --color-link: #5aa7ff;
   --shadow-color: rgba(0, 0, 0, 0.5);
+  --mono-icon-filter: none;
 }
 
 :root {
