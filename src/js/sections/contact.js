@@ -9,7 +9,7 @@ const callToAction = document.createElement('div');
 callToAction.classList.add('call-to-action');
 
 const heading2 = document.createElement('h2');
-heading2.textContent = 'Contact me';
+heading2.textContent = 'Contact';
 callToAction.appendChild(heading2);
 
 const blurb = document.createElement('p');

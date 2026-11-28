@@ -5,7 +5,7 @@ about.classList.add('about');
 about.id = 'about';
 
 const heading2 = document.createElement('h2');
-heading2.textContent = 'About me';
+heading2.textContent = 'About';
 about.appendChild(heading2);
 
 const paragraphs = [
