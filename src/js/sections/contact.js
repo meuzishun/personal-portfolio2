@@ -14,7 +14,7 @@ callToAction.appendChild(heading2);
 
 const blurb = document.createElement('p');
 blurb.textContent =
-  'If you enjoy my work and would like to discuss potentially working together, please feel free to contact me.';
+  "If you're working on something that needs to scale, or just needs explaining, let's talk.";
 callToAction.appendChild(blurb);
 
 contact.appendChild(callToAction);
