@@ -5,9 +5,20 @@ const portfolio = document.createElement('section');
 portfolio.classList.add('portfolio');
 portfolio.id = 'portfolio';
 
-projectsData.forEach((project) => {
-  const projectCard = createProjectCard(project);
-  portfolio.appendChild(projectCard);
-});
+const heading = document.createElement('h2');
+heading.classList.add('portfolio-title');
+heading.textContent = 'Projects';
+portfolio.appendChild(heading);
+
+const projectList = document.createElement('div');
+projectList.classList.add('project-list');
+portfolio.appendChild(projectList);
+
+projectsData
+  .filter((project) => project.featured)
+  .forEach((project) => {
+    const projectCard = createProjectCard(project);
+    projectList.appendChild(projectCard);
+  });
 
 export { portfolio };

@@ -4,6 +4,7 @@ function createProjectCard({
   description,
   link,
   repository,
+  tech = [],
 }) {
   const projectCard = document.createElement('div');
   projectCard.classList.add('project-card');
@@ -24,6 +25,18 @@ function createProjectCard({
   projectDescription.classList.add('project-description');
   projectDescription.textContent = description;
   projectCard.appendChild(projectDescription);
+
+  if (tech.length > 0) {
+    const projectTech = document.createElement('ul');
+    projectTech.classList.add('project-tech');
+    projectTech.setAttribute('aria-label', 'Built with');
+    tech.forEach((name) => {
+      const item = document.createElement('li');
+      item.textContent = name;
+      projectTech.appendChild(item);
+    });
+    projectCard.appendChild(projectTech);
+  }
 
   const projectLinks = document.createElement('div');
   projectLinks.classList.add('project-links');
