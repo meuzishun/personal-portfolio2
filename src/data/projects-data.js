@@ -10,8 +10,10 @@ const images = importAll(
   require.context('../assets/images/projects/', false, /\.(png|jpe?g|svg|gif)$/)
 );
 
+// Only projects marked `featured: true` are shown on the site.
 const projectsData = [
   {
+    featured: true,
     title: 'Player Piano',
     imageFile: images['playerPiano.jpg'],
     description:
@@ -20,6 +22,7 @@ const projectsData = [
     repository: 'https://github.com/meuzishun/player-piano',
   },
   {
+    featured: true,
     title: "You're Gonna Make Me Blog",
     imageFile: images['blog-image.jpg'],
     description:
@@ -28,6 +31,16 @@ const projectsData = [
     repository: 'https://github.com/meuzishun/blog-client',
   },
   {
+    featured: true,
+    title: "Where's Waldo",
+    imageFile: images['waldo.jpg'],
+    description:
+      "A digital version of the popular children's book series. The app times each player and ranks the fastest on a leaderboard.",
+    link: 'https://whereswaldo-ea81f.web.app/',
+    repository: 'https://github.com/meuzishun/wheres-waldo',
+  },
+  {
+    featured: true,
     title: 'Battleship',
     imageFile: images['battleship.jpg'],
     description:
@@ -42,14 +55,6 @@ const projectsData = [
       'A social media app modeled on platforms like Twitter and Facebook.',
     link: 'https://meuzishun.github.io/social-media-app/',
     repository: 'https://github.com/meuzishun/social-media-app',
-  },
-  {
-    title: "Where's Waldo",
-    imageFile: images['waldo.jpg'],
-    description:
-      "A digital version of the popular children's book series. The app times each player and ranks the fastest on a leaderboard.",
-    link: 'https://whereswaldo-ea81f.web.app/',
-    repository: 'https://github.com/meuzishun/wheres-waldo',
   },
   {
     title: 'Weather App',
