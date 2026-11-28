@@ -1,7 +1,7 @@
 // Site-wide content.
 
 const pitch =
-  "Software engineer, composer, academic. I build systems that scale, explain things behind the jargon, and make my mistakes early so they're cheap.";
+  "Software engineer, composer, educator. I build systems that scale, explain things behind the jargon, and make my mistakes early so they're cheap.";
 
 // TODO: Set to your résumé before deploying. Either a link (e.g. a Google
 // Drive PDF) or a file in src/assets imported like the images.
