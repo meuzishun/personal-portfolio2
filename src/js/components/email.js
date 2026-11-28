@@ -6,10 +6,10 @@ emailContainer.classList.add('email-container');
 const link = document.createElement('a');
 link.href = 'mailto:meuzishun@gmail.com';
 
-const emailIcon = document.createElement('object');
+const emailIcon = document.createElement('img');
 emailIcon.classList.add('svg');
-emailIcon.type = 'image/svg+xml';
-emailIcon.data = emailIconFile;
+emailIcon.src = emailIconFile;
+emailIcon.alt = '';
 
 const emailText = document.createElement('p');
 emailText.textContent = 'meuzishun@gmail.com';
