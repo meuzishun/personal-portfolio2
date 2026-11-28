@@ -1,7 +1,7 @@
 {
   "name": "personal-portfolio",
   "version": "1.0.0",
-  "description": "Personal portfolio site for Andrew Smith, web developer",
+  "description": "Personal portfolio site for Andrew Smith, software engineer",
   "homepage": "https://meuzishun.github.io/personal-portfolio2",
   "main": "index.js",
   "scripts": {

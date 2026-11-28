@@ -9,7 +9,7 @@ header.appendChild(topLink);
 
 const title = document.createElement('h1');
 title.classList.add('heading1');
-title.textContent = 'Andrew Smith, Web Developer';
+title.textContent = 'Andrew Smith, Software Engineer';
 topLink.appendChild(title);
 
 header.appendChild(themeSwitch);
