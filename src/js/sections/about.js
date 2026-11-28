@@ -22,7 +22,7 @@ const paragraphs = [
     ', an app for organizing small local meetups, shipping several end-to-end features on the way to its MVP.',
   ],
   [
-    'I like building systems that are easy to change and ready to grow, and I bring the habits teaching gave me: get the fundamentals right, explain things plainly, and treat mistakes as part of the process.',
+    'These days I work mostly in TypeScript: React and TanStack Query on the front end, Hono and PostgreSQL on the back end, running on Cloudflare Workers. I like building systems that are easy to change and ready to grow, and I bring the habits teaching gave me: get the fundamentals right, explain things plainly, and treat mistakes as part of the process.',
   ],
 ];
 
