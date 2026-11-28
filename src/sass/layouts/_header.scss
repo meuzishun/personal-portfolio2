@@ -19,8 +19,9 @@
   .brand {
     grid-area: brand;
 
-    h1 {
-      font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+    .brand-name {
+      @include heading-mixin(clamp(1.25rem, 2.5vw, 1.5rem));
+      font-weight: 500;
     }
   }
 
