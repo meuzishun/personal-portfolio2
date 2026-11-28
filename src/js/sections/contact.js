@@ -1,4 +1,4 @@
-import { emailContainer } from '../components/email.js';
+import { createEmailRow } from '../components/email.js';
 import { createContactLinks } from '../components/contact-icons.js';
 
 const contact = document.createElement('section');
@@ -18,7 +18,7 @@ blurb.textContent =
 callToAction.appendChild(blurb);
 
 contact.appendChild(callToAction);
-contact.appendChild(emailContainer);
+contact.appendChild(createEmailRow());
 contact.appendChild(createContactLinks());
 
 export { contact };
