@@ -17,23 +17,29 @@ const contactLinks = [
   },
 ];
 
-const linksContainer = document.createElement('div');
-linksContainer.classList.add('links');
+// Returns a new container each time so the links can appear in more
+// than one place on the page.
+function createContactLinks() {
+  const linksContainer = document.createElement('div');
+  linksContainer.classList.add('links');
 
-contactLinks.forEach(({ label, href, iconFile, mono }) => {
-  const link = document.createElement('a');
-  link.href = href;
-  link.target = '_blank';
-  link.rel = 'noopener noreferrer';
+  contactLinks.forEach(({ label, href, iconFile, mono }) => {
+    const link = document.createElement('a');
+    link.href = href;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
 
-  const icon = document.createElement('img');
-  icon.classList.add('icon');
-  if (mono) icon.classList.add('icon-mono');
-  icon.src = iconFile;
-  icon.alt = `${label} (opens in new tab)`;
+    const icon = document.createElement('img');
+    icon.classList.add('icon');
+    if (mono) icon.classList.add('icon-mono');
+    icon.src = iconFile;
+    icon.alt = `${label} (opens in new tab)`;
 
-  link.appendChild(icon);
-  linksContainer.appendChild(link);
-});
+    link.appendChild(icon);
+    linksContainer.appendChild(link);
+  });
 
-export { linksContainer };
+  return linksContainer;
+}
+
+export { createContactLinks };

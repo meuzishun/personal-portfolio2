@@ -49,7 +49,7 @@ module.exports = (env, argv) => ({
   },
   plugins: [
     new HtmlWebpackPlugin({
-      title: 'Andrew Smith — Web Developer',
+      title: 'Andrew Smith — Software Engineer',
       filename: 'index.html',
       template: 'src/template.html',
     }),

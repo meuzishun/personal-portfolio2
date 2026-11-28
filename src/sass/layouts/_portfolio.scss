@@ -2,7 +2,6 @@
 @use '../base' as *;
 
 .portfolio {
-  grid-area: portfolio;
   display: flex;
   flex-direction: column;
   // Without this, the section grows to the full width of the swipe

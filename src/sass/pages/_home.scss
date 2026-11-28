@@ -2,6 +2,14 @@
 
 :root {
   --page_width: 1440px;
+  // Height of the sticky header, so in-page links don't land underneath it.
+  --header-offset: 7rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
 }
 
 body {
@@ -11,55 +19,18 @@ body {
 }
 
 .home-wrapper {
-  height: 100vh;
-  height: calc(var(--vh, 1vh) * 100);
   max-width: var(--page_width);
   margin: 0 auto;
-  display: grid;
-  grid-template-columns: 1fr;
-  grid-template-rows: auto 1fr auto;
-  grid-template-areas: 'header' 'main' 'navbar';
-
-  .header {
-    grid-area: header;
-  }
-
-  .navbar {
-    grid-area: navbar;
-  }
 
   .main-container {
-    grid-area: main;
-    scroll-behavior: smooth;
-    scroll-snap-type: y mandatory;
-    overflow-y: scroll;
-    display: grid;
-
-    grid-template-rows: repeat(3, 100%);
-    grid-template-areas: 'welcome' 'portfolio' 'contact';
-
     section {
-      scroll-snap-align: start;
+      scroll-margin-top: var(--header-offset);
     }
   }
 }
 
-//* laptop
 @media (min-width: $mediumBreakpoint) {
-  .home-wrapper {
-    grid-template-columns: 1fr auto;
-    justify-content: space-between;
-    grid-template-areas:
-      'header navbar'
-      'main main';
-
-    .main-container {
-      scroll-snap-type: none;
-      grid-template-rows: 100% auto 100%;
-
-      section {
-        scroll-snap-align: none;
-      }
-    }
+  :root {
+    --header-offset: 5rem;
   }
 }
