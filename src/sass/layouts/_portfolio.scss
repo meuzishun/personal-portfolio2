@@ -5,6 +5,9 @@
   grid-area: portfolio;
   display: flex;
   flex-direction: column;
+  // Without this, the section grows to the full width of the swipe
+  // carousel and every section on the page becomes wider than the screen.
+  min-width: 0;
 
   .portfolio-title {
     padding: 1rem 2rem;
