@@ -21,7 +21,7 @@ const projectsData = [
     description:
       'An ear-training app for music students. It plays short melodic patterns, the student plays them back on the on-screen piano or their computer keyboard, and each note is checked as they go. All sound is synthesized in the browser with the Web Audio API.',
     tech: ['JavaScript', 'Web Audio API', 'HTML', 'CSS'],
-    link: 'https://dev.meuzishun.com/',
+    link: 'https://meuzishun.github.io/player-piano/',
     repository: 'https://github.com/meuzishun/player-piano',
   },
   {
