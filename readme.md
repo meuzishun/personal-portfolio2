@@ -1,65 +1,41 @@
-# Webpack App Starter
+# Andrew Smith — Portfolio
 
-A frontend environment for building JavaScript applications expanded from [Brad Traversy's project](https://github.com/bradtraversy/webpack-starter) of the same name.
+My personal portfolio site, showcasing web development projects.
 
-Includes the following features...
+**Live site:** https://meuzishun.github.io/personal-portfolio2
 
-- Babel Loader
-- Sass Loader With Dart Sass
-- HTMLWebpackPlugin
-- WebpackDevServer
-- Asset Resource Loader
-- Source Maps
-- Caching
+## Built with
 
-## Getting started
+- Vanilla JavaScript (ES modules)
+- Sass, organized with the 7-1 pattern
+- Webpack and Babel
+- Deployed to GitHub Pages with `gh-pages`
 
-Copy the entire directory to a new directory
+## Running locally
 
 ```
-cp -r this_directory new_directory
-```
-
-Install npm package
-
-```
-npm i
-```
-
-Initialize git
-
-```
-git init
-```
-
-Change app name in webpack.config.js
-
-## Usage
-
-Run Dev Server (Port 3000)
-
-```
+npm install
 npm run dev
 ```
 
-Images and other assets should be imported to js files:
+The dev server runs at http://localhost:3000.
+
+## Building and deploying
 
 ```
-import [asset-name] from '../assets/[asset-filename]';
+npm run build    # outputs to dist/
+npm run deploy   # builds, then publishes dist/ to the gh-pages branch
 ```
 
-Styles are meant to be written with Sass and organized in a style similar to [Kevin Powell's strategy](https://youtu.be/9Ld-aOKsEDk) and 7-1 pattern from [Kitty Giraudel](https://sass-guidelin.es/). Create new partials and store them in the appropriate scss directory. Then forward them via the \_index.scss file in the same directory:
+## Project structure
 
 ```
-@forward '../[directory-name]/[partial-name-without-underscore-or-extension]';
+src/
+  data/      project list shown in the portfolio section
+  js/        page, section, and component modules
+  sass/      styles (abstracts, base, components, layouts, pages)
+  assets/    icons and images
 ```
 
-## Build for production
-
-```
-npm run build
-```
-
-## Demo App
-
-Replace with your own code and install other packages as needed
+To add a project, add an entry to `src/data/projects-data.js` and put its
+image in `src/assets/images/projects/`.

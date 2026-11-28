@@ -2,65 +2,98 @@
 @use '../pages' as *;
 
 .project-card {
-  height: 100%;
   display: grid;
-  grid-gap: 1vh;
-  // justify-items: space-evenly;
-  grid-template-columns: 1fr;
-  grid-template-rows: auto auto 1fr auto;
-  // border: 1px solid rgb(48, 48, 48);
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas:
+    'title'
+    'image'
+    'description'
+    'tech'
+    'links';
+  align-content: start;
+  gap: 1rem;
   border-radius: 0.5rem;
-  padding: 2rem;
-  @include set-background(rgb(45, 45, 45));
+  padding: 1.25rem;
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  box-shadow: 0 1px 3px var(--shadow-color);
+
+  .project-title {
+    grid-area: title;
+  }
 
   .project-image {
-    object-fit: cover;
+    grid-area: image;
     width: 100%;
-    // max-height: 50%;
+    height: auto;
+    aspect-ratio: 1000 / 532;
+    object-fit: cover;
+    object-position: top center;
     border-radius: 0.25rem;
+    border: 1px solid var(--color-border);
+  }
+
+  .project-description {
+    grid-area: description;
+  }
+
+  .project-tech {
+    grid-area: tech;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+
+    li {
+      @include text-mixin(0.85rem);
+      padding: 0.15rem 0.65rem;
+      border: 1px solid var(--color-border);
+      color: var(--color-text-muted);
+      border-radius: 999px;
+    }
   }
 
   .project-links {
+    grid-area: links;
     display: flex;
-    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 0.5rem;
 
     a {
-      @include set-background(rgba(0, 132, 255, 0.811));
-      box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.55);
-      display: flex;
-      gap: 0.5rem;
-      align-items: center;
-      margin: 1.5rem 0;
-      padding: 0.5rem 1rem;
-      border-radius: 5000px;
-      border: none;
-      align-self: center;
-      transition: all 200ms ease-in-out;
+      @include pill-button;
+      margin: 0;
+      font-size: 1rem;
+    }
 
-      &:hover {
-        transform: scale(1.025);
-        box-shadow: 6px 6px 10px rgba(0, 0, 0, 0.45);
-      }
-
-      &:active {
-        transform: scale(0.975);
-        box-shadow: 1px 1px 1px rgba(0, 0, 0, 0.85);
-      }
+    .project-repo-link {
+      @include pill-button-secondary;
+      margin: 0;
+      font-size: 1rem;
     }
   }
 }
 
 @media (min-width: $mediumBreakpoint) {
   .project-card {
-    .project-image {
-      // height: auto;
-      object-fit: cover;
-      object-position: center center;
-    }
+    padding: 2rem;
+  }
+}
+
+// Wide screens: screenshot on the left, details on the right.
+@media (min-width: $largeBreakpoint) {
+  .project-card {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    grid-template-areas:
+      'image title'
+      'image description'
+      'image tech'
+      'image links';
+    grid-template-rows: auto auto auto 1fr;
+    column-gap: 2rem;
+
     .project-links {
-      a {
-        font-size: 1rem;
-      }
+      align-self: end;
     }
   }
 }

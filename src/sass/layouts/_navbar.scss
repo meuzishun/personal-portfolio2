@@ -1,30 +1,29 @@
 @use '../abstracts' as *;
-@use '../pages' as *;
+
 .navbar {
-  align-self: center;
   .nav-links {
-    width: 100%;
-    padding: 2rem 1rem;
     display: flex;
-    flex-direction: row;
     flex-wrap: wrap;
     align-items: center;
-    justify-content: space-around;
+    justify-content: space-between;
     gap: 1rem;
-    // background-image: linear-gradient(rgba(0, 0, 0, 0.5), #000);
+
+    a {
+      font-size: 1.1rem;
+    }
 
     li {
-      border-bottom: 1px solid rgba(255, 255, 255, 0);
+      border-bottom: 1px solid transparent;
 
       &:hover {
-        border-bottom: 1px solid #fff;
+        border-bottom: 1px solid currentColor;
       }
     }
   }
 }
 
 @media (min-width: $mediumBreakpoint) {
-  .navbar {
-    margin-right: 2rem;
+  .navbar .nav-links {
+    gap: 1.5rem;
   }
 }

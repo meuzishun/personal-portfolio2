@@ -3,8 +3,8 @@ const HtmlWebpackPlugin = require('html-webpack-plugin');
 const BundleAnalyzerPlugin =
   require('webpack-bundle-analyzer').BundleAnalyzerPlugin;
 
-module.exports = {
-  mode: 'development',
+module.exports = (env, argv) => ({
+  mode: argv.mode || 'development',
   entry: {
     bundle: path.resolve(__dirname, 'src/js/index.js'),
   },
@@ -14,7 +14,7 @@ module.exports = {
     clean: true,
     assetModuleFilename: '[name][ext]',
   },
-  devtool: 'source-map',
+  devtool: argv.mode === 'production' ? false : 'source-map',
   devServer: {
     static: {
       directory: path.resolve(__dirname, 'dist'),
@@ -49,10 +49,10 @@ module.exports = {
   },
   plugins: [
     new HtmlWebpackPlugin({
-      title: 'Personal Portfolio',
+      title: 'Andrew Smith — Software Engineer',
       filename: 'index.html',
       template: 'src/template.html',
     }),
     // new BundleAnalyzerPlugin(),
   ],
-};
+});
