@@ -32,31 +32,52 @@
     }
   }
 
-  .icons-container {
-    overflow: hidden;
-    position: relative;
-    padding: 2rem 0 1rem;
+  .skills-title {
+    margin: 2rem 0 1rem;
+  }
 
-    .tech-icons {
-      width: 200%;
+  // Group label beside its tags on wider screens, stacked on phones.
+  .skills {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.4rem 1.5rem;
+    max-width: 70ch;
+
+    dt {
+      @include text-mixin(1rem);
+      font-weight: 700;
+      color: var(--color-text);
+      padding-top: 0.2rem;
+
+      &:not(:first-child) {
+        margin-top: 0.6rem;
+      }
+    }
+
+    dd ul {
       display: flex;
-      justify-content: space-around;
-      animation: icon-carousel 30s linear infinite;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    li {
+      @include text-mixin(0.9rem);
+      padding: 0.2rem 0.75rem;
+      border: 1px solid var(--color-border);
+      border-radius: 999px;
+      background-color: var(--color-surface);
+      color: var(--color-text);
     }
   }
 }
 
-@keyframes icon-carousel {
-  0% {
-    transform: translateX(0);
-  }
-  100% {
-    transform: translateX(-50%);
-  }
-}
+@media (min-width: $mediumBreakpoint) {
+  .about .skills {
+    grid-template-columns: max-content 1fr;
+    row-gap: 0.75rem;
 
-@media (prefers-reduced-motion: reduce) {
-  .about .icons-container .tech-icons {
-    animation: none;
+    dt:not(:first-child) {
+      margin-top: 0;
+    }
   }
 }

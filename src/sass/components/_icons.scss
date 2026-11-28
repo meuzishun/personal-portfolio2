@@ -2,14 +2,6 @@
   height: clamp(2rem, 4vw, 5rem);
 }
 
-.icons-container {
-  .tech-icons {
-    .icon {
-      height: clamp(0.25rem, 5vw, 3rem);
-    }
-  }
-}
-
 // White single-color icons, darkened in the light theme.
 .icon-mono {
   filter: var(--mono-icon-filter);
