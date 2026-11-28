@@ -2,26 +2,44 @@
 @use '../pages' as *;
 
 .project-card {
-  height: 100%;
   display: grid;
-  grid-gap: 1vh;
-  grid-template-columns: 1fr;
-  grid-template-rows: auto auto 1fr auto auto;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas:
+    'title'
+    'image'
+    'description'
+    'tech'
+    'links';
+  align-content: start;
+  gap: 1rem;
   border-radius: 0.5rem;
-  padding: 2rem;
+  padding: 1.25rem;
   background-color: var(--color-surface);
   color: var(--color-text);
   border: 1px solid var(--color-border);
   box-shadow: 0 1px 3px var(--shadow-color);
 
+  .project-title {
+    grid-area: title;
+  }
+
   .project-image {
-    object-fit: cover;
+    grid-area: image;
     width: 100%;
+    height: auto;
+    aspect-ratio: 1000 / 532;
+    object-fit: cover;
+    object-position: top center;
     border-radius: 0.25rem;
     border: 1px solid var(--color-border);
   }
 
+  .project-description {
+    grid-area: description;
+  }
+
   .project-tech {
+    grid-area: tech;
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem;
@@ -36,25 +54,46 @@
   }
 
   .project-links {
+    grid-area: links;
     display: flex;
-    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 0.5rem;
 
     a {
       @include pill-button;
+      margin: 0;
+      font-size: 1rem;
+    }
+
+    .project-repo-link {
+      @include pill-button-secondary;
+      margin: 0;
+      font-size: 1rem;
     }
   }
 }
 
 @media (min-width: $mediumBreakpoint) {
   .project-card {
-    .project-image {
-      object-fit: cover;
-      object-position: center center;
-    }
+    padding: 2rem;
+  }
+}
+
+// Wide screens: screenshot on the left, details on the right.
+@media (min-width: $largeBreakpoint) {
+  .project-card {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    grid-template-areas:
+      'image title'
+      'image description'
+      'image tech'
+      'image links';
+    grid-template-rows: auto auto auto 1fr;
+    column-gap: 2rem;
+
     .project-links {
-      a {
-        font-size: 1rem;
-      }
+      align-self: end;
     }
   }
 }
