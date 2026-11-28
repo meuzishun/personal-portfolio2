@@ -24,6 +24,16 @@ const projectsData = [
   },
   {
     featured: true,
+    title: 'Single Chord Identification',
+    imageFile: images['singleChord.jpg'],
+    description:
+      'An ear-training app for music theory students. It plays a progression to set the key, then a random chord from the categories the student picks, from diatonic triads and inversions to secondary dominants, borrowed chords, and augmented sixths. The student names it by Roman numeral. Sampled piano audio is loaded and scheduled with the Web Audio API.',
+    tech: ['JavaScript', 'Web Audio API', 'HTML', 'Sass'],
+    link: 'https://meuzishun.github.io/single-chord-identification/',
+    repository: 'https://github.com/meuzishun/single-chord-identification',
+  },
+  {
+    featured: true,
     title: "You're Gonna Make Me Blog",
     imageFile: images['blog-image.jpg'],
     description:
