@@ -38,33 +38,38 @@ function createProjectCard({
     projectCard.appendChild(projectTech);
   }
 
-  const projectLinks = document.createElement('div');
-  projectLinks.classList.add('project-links');
-  projectCard.appendChild(projectLinks);
+  // Each link is optional: a project with no public site or repo just
+  // leaves that button out (and the row is skipped if both are missing).
+  const links = [
+    {
+      href: link,
+      text: 'Live Site',
+      label: 'live site',
+      className: 'project-live-link',
+    },
+    {
+      href: repository,
+      text: 'Repo',
+      label: 'repository',
+      className: 'project-repo-link',
+    },
+  ].filter(({ href }) => href);
 
-  const projectLiveLink = document.createElement('a');
-  projectLiveLink.classList.add('project-live-link');
-  projectLiveLink.href = link;
-  projectLiveLink.target = '_blank';
-  projectLiveLink.rel = 'noopener noreferrer';
-  projectLiveLink.textContent = 'Live Site';
-  projectLiveLink.setAttribute(
-    'aria-label',
-    `${title} live site (opens in new tab)`
-  );
-  projectLinks.appendChild(projectLiveLink);
-
-  const projectRepoLink = document.createElement('a');
-  projectRepoLink.classList.add('project-repo-link');
-  projectRepoLink.href = repository;
-  projectRepoLink.textContent = 'Repo';
-  projectRepoLink.setAttribute(
-    'aria-label',
-    `${title} repository (opens in new tab)`
-  );
-  projectRepoLink.target = '_blank';
-  projectRepoLink.rel = 'noopener noreferrer';
-  projectLinks.appendChild(projectRepoLink);
+  if (links.length > 0) {
+    const projectLinks = document.createElement('div');
+    projectLinks.classList.add('project-links');
+    links.forEach(({ href, text, label, className }) => {
+      const anchor = document.createElement('a');
+      anchor.classList.add(className);
+      anchor.href = href;
+      anchor.target = '_blank';
+      anchor.rel = 'noopener noreferrer';
+      anchor.textContent = text;
+      anchor.setAttribute('aria-label', `${title} ${label} (opens in new tab)`);
+      projectLinks.appendChild(anchor);
+    });
+    projectCard.appendChild(projectLinks);
+  }
 
   return projectCard;
 }

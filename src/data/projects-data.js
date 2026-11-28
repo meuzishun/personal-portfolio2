@@ -11,6 +11,8 @@ const images = importAll(
 );
 
 // Only projects marked `featured: true` are shown on the site.
+// `link` (live site) and `repository` are optional; leave either out
+// and its button is not shown.
 const projectsData = [
   {
     featured: true,
