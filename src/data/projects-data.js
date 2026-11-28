@@ -17,7 +17,7 @@ const projectsData = [
     title: 'Player Piano',
     imageFile: images['playerPiano.jpg'],
     description:
-      'A music training application that plays musical gestures of various lengths for the user to play back. Helpful with music theory and aural skills.',
+      'An ear-training app for music students. It plays short melodic patterns, the student plays them back on the on-screen piano or their computer keyboard, and each note is checked as they go. All sound is synthesized in the browser with the Web Audio API.',
     link: 'https://dev.meuzishun.com/',
     repository: 'https://github.com/meuzishun/player-piano',
   },
@@ -26,7 +26,7 @@ const projectsData = [
     title: "You're Gonna Make Me Blog",
     imageFile: images['blog-image.jpg'],
     description:
-      'A full-stack blogging app.',
+      'A full-stack blogging platform: an Express and MongoDB REST API with JWT authentication, plus a React front end for readers. Login state is shared through React context, and API request state is managed with useReducer.',
     link: 'https://meuzishun.github.io/blog-client/',
     repository: 'https://github.com/meuzishun/blog-client',
   },
@@ -35,7 +35,7 @@ const projectsData = [
     title: "Where's Waldo",
     imageFile: images['waldo.jpg'],
     description:
-      "A digital version of the popular children's book series. The app times each player and ranks the fastest on a leaderboard.",
+      "A photo-tagging game based on the children's books. Players race to find the hidden characters, and the fastest times are saved to a Firebase leaderboard.",
     link: 'https://whereswaldo-ea81f.web.app/',
     repository: 'https://github.com/meuzishun/wheres-waldo',
   },
@@ -44,7 +44,7 @@ const projectsData = [
     title: 'Battleship',
     imageFile: images['battleship.jpg'],
     description:
-      'A take on the classic board game of the same name.',
+      'The classic board game against a computer opponent. After a hit, the AI stops firing at random and targets the surrounding cells until the ship is sunk. Ship, board, and player logic is unit-tested with Jest.',
     link: 'https://meuzishun.github.io/battleship/',
     repository: 'https://github.com/meuzishun/battleship',
   },
