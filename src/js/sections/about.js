@@ -1,8 +1,8 @@
-import { iconsContainer } from './tech-icons.js';
+import { iconsContainer } from '../components/tech-icons.js';
 
-const about = document.createElement('div');
+const about = document.createElement('section');
 about.classList.add('about');
-about.classList.add('hidden');
+about.id = 'about';
 
 const heading2 = document.createElement('h2');
 heading2.textContent = 'About me';

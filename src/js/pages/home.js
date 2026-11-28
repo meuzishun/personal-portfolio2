@@ -1,6 +1,7 @@
 import { header } from '../sections/header';
 import { welcome } from '../sections/welcome';
 import { portfolio } from '../sections/portfolio';
+import { about } from '../sections/about';
 import { contact } from '../sections/contact';
 
 const homeWrapper = document.createElement('div');
@@ -13,6 +14,7 @@ homeWrapper.appendChild(mainContainer);
 
 mainContainer.appendChild(welcome);
 mainContainer.appendChild(portfolio);
+mainContainer.appendChild(about);
 mainContainer.appendChild(contact);
 
 export { homeWrapper };
