@@ -28,7 +28,9 @@ const paragraphs = [
       text: 'Boston Code and Coffee',
       href: 'https://www.meetup.com/boston-code-and-coffee/',
     },
-    ' and serve on the board of the Cambridge Dev Lab.',
+    ' and serve on the board of the ',
+    { text: 'Cambridge Dev Lab', href: 'https://www.cambridge-dev.org/' },
+    '.',
   ],
 ];
 
