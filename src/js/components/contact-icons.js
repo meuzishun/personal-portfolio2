@@ -11,13 +11,16 @@ const contactLinks = [
     label: 'GitHub',
     href: 'https://github.com/meuzishun',
     iconFile: githubIconFile,
+    // The GitHub logo is single-color white, so it is darkened in the
+    // light theme.
+    mono: true,
   },
 ];
 
 const linksContainer = document.createElement('div');
 linksContainer.classList.add('links');
 
-contactLinks.forEach(({ label, href, iconFile }) => {
+contactLinks.forEach(({ label, href, iconFile, mono }) => {
   const link = document.createElement('a');
   link.href = href;
   link.target = '_blank';
@@ -25,6 +28,7 @@ contactLinks.forEach(({ label, href, iconFile }) => {
 
   const icon = document.createElement('img');
   icon.classList.add('icon');
+  if (mono) icon.classList.add('icon-mono');
   icon.src = iconFile;
   icon.alt = `${label} (opens in new tab)`;
 

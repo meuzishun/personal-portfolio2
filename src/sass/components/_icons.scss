@@ -10,6 +10,7 @@
   }
 }
 
-object {
-  pointer-events: none;
+// White single-color icons, darkened in the light theme.
+.icon-mono {
+  filter: var(--mono-icon-filter);
 }

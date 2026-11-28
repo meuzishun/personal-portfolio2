@@ -1,0 +1,48 @@
+// Color tokens for the light and dark themes.
+//
+// The theme follows the operating system by default. Setting
+// data-theme="light" or data-theme="dark" on <html> overrides it.
+
+@mixin light-tokens {
+  color-scheme: light;
+  --color-bg: #f6f7f9;
+  --color-surface: #ffffff;
+  --color-text: #1b1f27;
+  --color-text-muted: #566070;
+  --color-border: #d9dee5;
+  --color-accent: #1a66c9;
+  --color-accent-hover: #1557a8;
+  --color-on-accent: #ffffff;
+  --color-link: #1a66c9;
+  --shadow-color: rgba(16, 24, 40, 0.12);
+  --mono-icon-filter: invert(1);
+}
+
+@mixin dark-tokens {
+  color-scheme: dark;
+  --color-bg: #0f1218;
+  --color-surface: #181c23;
+  --color-text: #e6e9ee;
+  --color-text-muted: #9aa3b2;
+  --color-border: #2b313b;
+  --color-accent: #1a66c9;
+  --color-accent-hover: #2272d9;
+  --color-on-accent: #ffffff;
+  --color-link: #5aa7ff;
+  --shadow-color: rgba(0, 0, 0, 0.5);
+  --mono-icon-filter: none;
+}
+
+:root {
+  @include light-tokens;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    @include dark-tokens;
+  }
+}
+
+:root[data-theme='dark'] {
+  @include dark-tokens;
+}

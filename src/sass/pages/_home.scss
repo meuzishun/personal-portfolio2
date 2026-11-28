@@ -6,7 +6,8 @@
 
 body {
   font-size: 16px;
-  @include set-background($darkBackgroundColor);
+  background-color: var(--color-bg);
+  color: var(--color-text);
 }
 
 .home-wrapper {
