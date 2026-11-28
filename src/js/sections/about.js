@@ -1,5 +1,3 @@
-import { createSkillsList } from '../components/skills-list.js';
-
 const about = document.createElement('section');
 about.classList.add('about');
 about.id = 'about';
@@ -22,7 +20,10 @@ const paragraphs = [
     ', an app for organizing small local meetups, shipping several end-to-end features on the way to its MVP.',
   ],
   [
-    'I like building systems that are easy to change and ready to grow, and I bring the habits teaching gave me: get the fundamentals right, explain things plainly, and treat mistakes as part of the process.',
+    'These days I work mostly in TypeScript: React and TanStack Query on the front end, Hono and PostgreSQL on the back end, running on Cloudflare Workers. I like building systems that are easy to change and ready to grow, and I bring the habits teaching gave me: get the fundamentals right, explain things plainly, and treat mistakes as part of the process.',
+  ],
+  [
+    "Outside of work, I'm the lead organizer of Boston Code and Coffee and serve on the board of the Cambridge Dev Lab.",
   ],
 ];
 
@@ -43,11 +44,5 @@ paragraphs.forEach((parts) => {
   });
   about.appendChild(blurb);
 });
-
-const skillsHeading = document.createElement('h3');
-skillsHeading.classList.add('skills-title');
-skillsHeading.textContent = 'Skills';
-about.appendChild(skillsHeading);
-about.appendChild(createSkillsList());
 
 export { about };
