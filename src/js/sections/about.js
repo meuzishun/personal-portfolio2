@@ -15,9 +15,9 @@ const paragraphs = [
     "I'm a full-stack software engineer, a published composer, and an educator at several higher education institutions in the New England area. I started programming to build tools that helped my students practice core skills, and it quickly grew into a second career.",
   ],
   [
-    "Since then I've helped integrate AI into Aurora, ",
+    "Since then I've built the UI for Aurora, the AI integration in ",
     { text: 'Wise Systems', href: 'https://www.wisesystems.com/' },
-    "' last-mile delivery coordination product. At Team Forward, I was one of the top contributors to ",
+    "' last-mile delivery platform. At Team Forward, I was one of the top contributors to ",
     { text: 'Spark', href: 'https://www.startspark.io/' },
     ', an app for organizing small local meetups, shipping several end-to-end features on the way to its MVP.',
   ],
