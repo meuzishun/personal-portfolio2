@@ -22,6 +22,9 @@ const paragraphs = [
   [
     'These days I work mostly in TypeScript: React and TanStack Query on the front end, Hono and PostgreSQL on the back end, running on Cloudflare Workers. I like building systems that are easy to change and ready to grow, and I bring the habits teaching gave me: get the fundamentals right, explain things plainly, and treat mistakes as part of the process.',
   ],
+  [
+    "Outside of work, I'm the lead organizer of Boston Code and Coffee and serve on the board of the Cambridge Dev Lab.",
+  ],
 ];
 
 paragraphs.forEach((parts) => {
