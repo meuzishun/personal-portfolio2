@@ -1,5 +1,3 @@
-import { createSkillsList } from '../components/skills-list.js';
-
 const about = document.createElement('section');
 about.classList.add('about');
 about.id = 'about';
@@ -43,11 +41,5 @@ paragraphs.forEach((parts) => {
   });
   about.appendChild(blurb);
 });
-
-const skillsHeading = document.createElement('h3');
-skillsHeading.classList.add('skills-title');
-skillsHeading.textContent = 'Skills';
-about.appendChild(skillsHeading);
-about.appendChild(createSkillsList());
 
 export { about };
