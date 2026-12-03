@@ -59,3 +59,12 @@
     box-shadow: 0 2px 6px var(--shadow-color);
   }
 }
+
+// Content column shared by the sections below the hero, matching the
+// width of the intro. Padding (rather than max-width) centers the content
+// so a section's background and borders still run the full width.
+$contentWidth: 1000px;
+
+@mixin content-column($minGutter: 2rem) {
+  padding-inline: max(#{$minGutter}, calc((100% - #{$contentWidth}) / 2));
+}
